@@ -3,7 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- font awesome cdn-->
+    <link rel="stylesheet" href="css/animate.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+      integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
 
     <link
       rel="stylesheet"
@@ -26,8 +33,8 @@
       <div
         class="container d-flex flex-column flex-sm-row gap-4 justify-content-between align-items-center py-4 pe-md-5"
       >
-        <h1>adamkeyes</h1>
-        <nav class="d-flex gap-4 fs-3 align-items-center">
+        <h1 class="wow animate__animated animate__fadeInLeft">adamkeyes</h1>
+        <nav class="wow animate__animated animate__fadeInRight d-flex gap-4 fs-3 align-items-center">
           <a href="#" class="text-white"><i class="fa-brands fa-github"></i></a>
           <img
             src="./img/simple-icons_frontendmentor.png"
@@ -45,19 +52,22 @@
     </header>
 
     <section>
-        <img src="./img/Group 26.png" alt="" style="position: absolute;
-        z-index: -1; top: 25%;">
+      <img
+        src="./img/Group 26.png"
+        alt=""
+        style="position: absolute; z-index: -1; top: 25%"
+      />
       <div
-        class="container border-bottom d-flex justify-content-between  flex-column flex-md-row flex-wrap"
-        style="font-family: Space Grotesk, sans-serif; padding-bottom: 100px;"
+        class="container border-bottom d-flex justify-content-between flex-column flex-md-row flex-wrap"
+        style="font-family: Space Grotesk, sans-serif; padding-bottom: 100px"
       >
-        <div class="left" style="">
+        <div class="left wow animate__animated animate__fadeInLeft" style="">
           <h1
             class=""
             style="
               width: 709px;
               max-width: 100%;
-            
+
               font-size: clamp(20px, 5vw, 88px);
               font-family: Space Grotesk;
               font-weight: 700;
@@ -69,7 +79,7 @@
             <span style="border-bottom: 4px solid #4ee1a0">Adam Keyes.</span>
           </h1>
 
-          <p class="mt-4 " style="">
+          <p class="mt-4" style="">
             Based in the UK, I’m a front-end developer passionate about building
             accessible web apps that users love.
           </p>
@@ -89,9 +99,9 @@
             >CONTACT ME</a
           >
         </div>
-        <div class="right d-flex align-items-end" style="position: relative">
-            <img src="./img/Oval (1).png" alt="" class="im1">
-            <img src="./img/Oval.png" alt="" class="im2">
+        <div class="right wow animate__animated animate__fadeInRight d-flex align-items-end" style="position: relative">
+          <img src="./img/Oval (1).png" alt="" class="im1" />
+          <img src="./img/Oval.png" alt="" class="im2" />
 
           <img
             src="./img/heroImg.png"
@@ -103,133 +113,135 @@
       </div>
     </section>
 
-
-    <section class="skills ">
-        <img src="./img/Group 26 (right).png" class="imgG" alt="">
-        <div class="container d-flex flex-wrap gap-5">
-            <div class="cards">
-                <h2>HTML</h2>
-                <p>4 Years Experience</p>
-            </div>
-            <div class="cards">
-                <h2>CSS</h2>
-                <p>3 Years Experience</p>
-            </div>
-            <div class="cards">
-                <h2>Javascript</h2>
-                <p>4 Years Experience</p>
-            </div>
-            <div class="cards">
-                <h2>Accessibility</h2>
-                <p>4 Years Experience</p>
-            </div>
-            <div class="cards">
-                <h2>React</h2>
-                <p>4 Years Experience</p>
-            </div>
-            <div class="cards">
-                <h2>Sass</h2>
-                <p>3 Years Experience</p>
-            </div>
-           
+    <section class="skills">
+      <img src="./img/Group 26 (right).png" class="imgG" alt="" />
+      <div class="container d-flex flex-wrap gap-5 wow animate__animated animate__fadeInUp">
+        <div class="cards">
+          <h2>HTML</h2>
+          <p>4 Years Experience</p>
         </div>
+        <div class="cards">
+          <h2>CSS</h2>
+          <p>3 Years Experience</p>
+        </div>
+        <div class="cards">
+          <h2>Javascript</h2>
+          <p>4 Years Experience</p>
+        </div>
+        <div class="cards">
+          <h2>Accessibility</h2>
+          <p>4 Years Experience</p>
+        </div>
+        <div class="cards">
+          <h2>React</h2>
+          <p>4 Years Experience</p>
+        </div>
+        <div class="cards">
+          <h2>Sass</h2>
+          <p>3 Years Experience</p>
+        </div>
+      </div>
     </section>
 
     <section class="projects py-5">
-        <div class="container">
-            <div class="d-flex justify-content-between">
-                 <h1 class="text-center">Projects</h1>
-                 <a href="#" class="butn">Contact Me</a>
-            </div>
-
-            <div class="d-flex flex-wrap  mt-5">
-                 <div class="project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5" >
-                <img src="./img/proj1.png" class="img-fluid" alt="">
-                <h2 class="fs-5">DESIGN PORTFOLIO</h2>
-                <p class="d-flex gap-4"> Html  <span> Css</span></p>
-                <div class="d-flex gap-5">
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW PROJECT</p>
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW CODE</p>
-                </div>
-            </div>
-            <div class="project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5" >
-                <img src="./img/proj2.png" class="img-fluid" alt="">
-                <h2 class="fs-5">E-LEARNING LANDING PAGE</h2>
-                <p class="d-flex gap-4"> Html  <span> Css</span></p>
-                <div class="d-flex gap-5">
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW PROJECT</p>
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW CODE</p>
-                </div>
-            </div>
-            <div class="project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5" >
-                <img src="./img/proj3.png" class="img-fluid" alt="">
-                <h2 class="fs-5">TODO WEB APP</h2>
-                <p class="d-flex gap-4"> Html  <span> Css</span> Javascript</p>
-                <div class="d-flex gap-5">
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW PROJECT</p>
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW CODE</p>
-                </div>
-            </div>
-            <div class="project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5" >
-                <img src="./img/proj4.png" class="img-fluid" alt="">
-                <h2 class="fs-5">ENTERTAINMENT WEB APP</h2>
-                <p class="d-flex gap-4"> Html  <span> Css</span> Javascript</p>
-                <div class="d-flex gap-5">
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW PROJECT</p>
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW CODE</p>
-                </div>
-            </div>
-            <div class="project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5" >
-                <img src="./img/proj5.png" class="img-fluid" alt="">
-                <h2 class="fs-5">MEMORY GAME</h2>
-                <p class="d-flex gap-4"> Html  <span> Css</span> Javascript</p>
-                <div class="d-flex gap-5">
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW PROJECT</p>
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW CODE</p>
-                </div>
-            </div>
-            <div class="project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5" >
-                <img src="./img/proj6.png" class="img-fluid" alt="">
-                <h2 class="fs-5">ART GALLERY SHOWCASE</h2>
-                <p class="d-flex gap-4"> Html  <span> Css</span> Javascript</p>
-                <div class="d-flex gap-5">
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW PROJECT</p>
-                    <p class="butn hideBtn" style="font-size: 100%;">VIEW CODE</p>
-                </div>
-            </div>
-            </div>
-           
-           
-
+      <div class="container">
+        <div class="d-flex justify-content-between">
+          <h1 class="text-center wow animate__animated animate__fadeInLeft">Projects</h1>
+          <a href="#" class="butn wow animate__animated animate__fadeInRight">Contact Me</a>
         </div>
 
+        <div class="d-flex flex-wrap mt-5">
+          <div class="wow animate__animated animate__fadeInLeft project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5">
+            <img src="./img/proj1.png" class="img-fluid" alt="" />
+            <h2 class="fs-5">DESIGN PORTFOLIO</h2>
+            <p class="d-flex gap-4">Html <span> Css</span></p>
+            <div class="d-flex gap-5">
+              <p class="butn hideBtn" style="font-size: 100%">VIEW PROJECT</p>
+              <p class="butn hideBtn" style="font-size: 100%">VIEW CODE</p>
+            </div>
+          </div>
+          <div class=" wow animate__animated animate__fadeInRight project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5">
+            <img src="./img/proj2.png" class="img-fluid" alt="" />
+            <h2 class="fs-5">E-LEARNING LANDING PAGE</h2>
+            <p class="d-flex gap-4">Html <span> Css</span></p>
+            <div class="d-flex gap-5">
+              <p class="butn hideBtn" style="font-size: 100%">VIEW PROJECT</p>
+              <p class="butn hideBtn" style="font-size: 100%">VIEW CODE</p>
+            </div>
+          </div>
+          <div class="wow animate__animated animate__fadeInLeft project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5">
+            <img src="./img/proj3.png" class="img-fluid" alt="" />
+            <h2 class="fs-5">TODO WEB APP</h2>
+            <p class="d-flex gap-4">Html <span> Css</span> Javascript</p>
+            <div class="d-flex gap-5">
+              <p class="butn hideBtn" style="font-size: 100%">VIEW PROJECT</p>
+              <p class="butn hideBtn" style="font-size: 100%">VIEW CODE</p>
+            </div>
+          </div>
+          <div class="wow animate__animated animate__fadeInRight project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5">
+            <img src="./img/proj4.png" class="img-fluid" alt="" />
+            <h2 class="fs-5">ENTERTAINMENT WEB APP</h2>
+            <p class="d-flex gap-4">Html <span> Css</span> Javascript</p>
+            <div class="d-flex gap-5">
+              <p class="butn hideBtn" style="font-size: 100%">VIEW PROJECT</p>
+              <p class="butn hideBtn" style="font-size: 100%">VIEW CODE</p>
+            </div>
+          </div>
+          <div class=" wow animate__animated animate__fadeInLeft project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5">
+            <img src="./img/proj5.png" class="img-fluid" alt="" />
+            <h2 class="fs-5">MEMORY GAME</h2>
+            <p class="d-flex gap-4">Html <span> Css</span> Javascript</p>
+            <div class="d-flex gap-5">
+              <p class="butn hideBtn" style="font-size: 100%">VIEW PROJECT</p>
+              <p class="butn hideBtn" style="font-size: 100%">VIEW CODE</p>
+            </div>
+          </div>
+          <div class=" wow animate__animated animate__fadeInRight project d-flex flex-column gap-2 col-md-6 col-sm-12 px-5">
+            <img src="./img/proj6.png" class="img-fluid" alt="" />
+            <h2 class="fs-5">ART GALLERY SHOWCASE</h2>
+            <p class="d-flex gap-4">Html <span> Css</span> Javascript</p>
+            <div class="d-flex gap-5">
+              <p class="butn hideBtn" style="font-size: 100%">VIEW PROJECT</p>
+              <p class="butn hideBtn" style="font-size: 100%">VIEW CODE</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-
-    <footer >
-        <div class="container py-5">
-            <div class="contact d-flex ">
-                <div class="leftf  col-6">
-                    <h2>Contact</h2>
-                    <p>I would love to hear about your project and how I could help. Please fill in the form, and I’ll get back to you as soon as possible.</p>
-                </div>
-                <div class="rightf col-6">
-                    <form >
-                        <input type="text" placeholder="Name">
-                        <input type="email" placeholder="Email">
-                        <textarea name="" id="" cols="30" rows="10" placeholder="Message"></textarea>
-                        <a href="#" class="butn">SEND MESSAGE</a>
-                    </form>            
-                </div>
-            </div>
-
+    <footer>
+      <div class="container py-5">
+        <div class="contact d-flex">
+          <div class="leftf col-6 wow animate__animated animate__lightSpeedInLeft">
+            <h2>Contact</h2>
+            <p>
+              I would love to hear about your project and how I could help.
+              Please fill in the form, and I’ll get back to you as soon as
+              possible.
+            </p>
+          </div>
+          <div class="rightf col-6 wow animate__animated animate__lightSpeedInRight">
+            <form>
+              <input type="text" placeholder="Name" />
+              <input type="email" placeholder="Email" />
+              <textarea
+                name=""
+                id=""
+                cols="30"
+                rows="10"
+                placeholder="Message"
+              ></textarea>
+              <a href="#" class="butn">SEND MESSAGE</a>
+            </form>
+          </div>
         </div>
-        <hr>
-              <div
+      </div>
+      <hr />
+      <div
         class="container d-flex flex-column flex-sm-row gap-4 justify-content-between align-items-center py-4 pe-md-5"
       >
-        <h1>adamkeyes</h1>
-        <nav class="d-flex gap-4 fs-3 align-items-center">
+        <h1  class="wow animate__animated animate__fadeInLeft" >adamkeyes</h1>
+        <nav class=" wow animate__animated animate__fadeInRight d-flex gap-4 fs-3 align-items-center">
           <a href="#" class="text-white"><i class="fa-brands fa-github"></i></a>
           <img
             src="./img/simple-icons_frontendmentor.png"
@@ -245,5 +257,15 @@
         </nav>
       </div>
     </footer>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"
+      integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script>
+      new WOW().init();
+    </script>
   </body>
 </html>

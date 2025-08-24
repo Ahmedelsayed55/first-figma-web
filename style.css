@@ -8,6 +8,8 @@
 body {
   background-color: #151515;
   color: white;
+  
+  overflow-x: hidden;
 }
 
 .left {
