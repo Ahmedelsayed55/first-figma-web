@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #151515;
+  color: white;
+}
+
+.left {
+  position: relative;
+  z-index: 4;
+
+  
+  padding-top: 100px;
+
+  @media screen and (min-width: 767px) and (max-width: 1398px) {
+    order: 2;
+    margin: auto;
+  }
+  @media screen and (max-width: 767px) {
+    width: 100%;
+    margin-right: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 20px;
+    order: 2;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 26px;
+    width: 370px;
+  }
+  a {
+    color: #ffffff;
+    &:hover {
+      color: #4ee1a0;
+    }
+  }
+}
+
+.right {
+  background: linear-gradient(to top, gray, transparent 100%);
+  width: 400px;
+  height: 720px;
+  max-width: 60%;
+  margin-top: -100px;
+  position: absolute;
+  right: 0px;
+  top: 0;
+  @media screen and (min-width: 767px) and (max-width: 1398px) {
+    width: 40%;
+    order: 1;
+    margin-left: auto;
+  }
+  @media screen and (max-width: 767px) {
+    order: 1;
+    background: linear-gradient(to top, gray, transparent 100%);
+    margin: auto;
+  }
+  .im1 {
+    position: absolute;
+    z-index: 1;
+    bottom: 100px;
+    left: -70px;
+    @media screen and (max-width: 767px) {
+      display: none;
+    }
+  }
+  .im2 {
+    position: absolute;
+    display: none;
+    z-index: 2;
+    bottom: 100px;
+    right: -100px;
+    @media screen and (max-width: 700px) {
+      display: block;
+    }
+  }
+}
+
+.cont {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.skills {
+  position: relative;
+  padding: 100px 0;
+
+  .imgG {
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    z-index: -1;
+  }
+  .cards {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+    width: 385px;
+    @media screen and (max-width: 767px) {
+      width: 100%;
+      align-items: center;
+    }
+  }
+}
+
+.project{
+  margin-bottom: 20px;
+}
+.butn{
+  padding: 15px 
+  0;
+
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  border-bottom: #4ee1a0 3px solid;
+  text-decoration: none;
+  &:hover{
+    color: #4ee1a0;
+  }
+}
+.hideBtn{
+  display: none;
+  @media screen and (max-width: 1200px) {
+    display: block;
+  }
+}
