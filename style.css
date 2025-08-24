@@ -14,7 +14,6 @@ body {
   position: relative;
   z-index: 4;
 
-  
   padding-top: 100px;
 
   @media screen and (min-width: 767px) and (max-width: 1398px) {
@@ -116,25 +115,123 @@ body {
   }
 }
 
-.project{
+.project {
   margin-bottom: 20px;
 }
-.butn{
-  padding: 15px 
-  0;
+.butn {
+  padding: 15px 0;
 
   font-size: 20px;
   font-weight: 700;
   color: rgb(255, 255, 255);
   border-bottom: #4ee1a0 3px solid;
   text-decoration: none;
-  &:hover{
+  &:hover {
     color: #4ee1a0;
   }
 }
-.hideBtn{
+.hideBtn {
   display: none;
   @media screen and (max-width: 1200px) {
     display: block;
+  }
+}
+
+footer {
+  background-color: #242424;
+  padding: 100px 0 0 0;
+
+  .contact {
+
+
+    @media screen and (max-width: 767px) {
+      flex-direction: column;
+
+      
+    }
+
+    .leftf {
+      @media screen and (max-width: 767px) {
+        width: 100%;
+ 
+
+        
+      }
+      h2 {
+        font-family: Space Grotesk;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: clamp(20px, 5vw, 88px);
+
+        line-height: 88px;
+        letter-spacing: -2.5px;
+      }
+      p{
+
+        font-family: Space Grotesk;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+color: #d9d9d9bd;
+;
+width: 67%;
+line-height: 28px;
+letter-spacing: 0px;
+
+@media screen and (max-width: 767px) {
+  width: 100%;
+  
+}
+
+      }
+    }
+  }
+
+  .rightf {
+    
+       @media screen and (max-width: 767px) {
+        width: 100%;
+   
+        
+      }
+    form {
+      width: 90%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      input {
+        outline: none;
+        border: none;
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid #4ee1a0;
+        color: white;
+        padding: 15px;
+      }
+      textarea {
+          outline: none;
+        border: none;
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid #4ee1a0;
+        color: white;
+        padding: 15px;
+      }
+    .butn {
+      padding: 15px 0;
+      width: 22%;
+      margin-left: auto;
+      text-align: center;
+      font-size: clamp(10px, 1vw, 16px);
+      font-weight: 700;
+      color: rgb(255, 255, 255);
+      border-bottom: #4ee1a0 3px solid;
+      text-decoration: none;
+      &:hover {
+        color: #4ee1a0;
+      }
+
+    }
+    }
   }
 }
